@@ -1,9 +1,0 @@
-git status
-
-git diff
-
-git add .
-git commit -m "comment"
-
-git push
-

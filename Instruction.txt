@@ -1,0 +1,10 @@
+git status
+
+git diff
+
+git add .
+git commit -m "comment"
+
+git push
+
+g++ -std=c++20 -Wall -Wextra -pedantic -g -Iinclude src/driver.cc src/solution.cc -o bin/driver.exe
